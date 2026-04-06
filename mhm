@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Static Template</title>
+  </head>
+  <body>
+    <h1>
+      Click on the hamburger menu at the top left to see other text you can use
+      inside the Fake Typer project! Each is in it's own .js file so you can
+      simply copy and paste!
+    </h1>
+  </body>
+</html>
